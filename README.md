@@ -1,4 +1,3 @@
-````md
 # Yet Another To-Do List
 
 Yet Another To-Do List is a customizable task management app designed to make organizing everyday work simple and approachable. Users can create notes, personalize the look of their list with different colour schemes and background images, and get on-screen instructions when launching the app for an easier first-time experience.
@@ -10,6 +9,11 @@ Yet Another To-Do List is a customizable task management app designed to make or
 - Personalized display with selectable colour schemes and background images
 - On-screen instructions shown at startup
 - Dockerized development environment for frontend, backend, and database services
+
+## Images
+
+<img width="2559" height="1344" alt="image" src="https://github.com/user-attachments/assets/be113975-34ff-496f-aebf-98ba1dfbc1a6" />
+
 
 ## Tech Stack
 
